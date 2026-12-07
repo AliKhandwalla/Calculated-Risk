@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 
@@ -6,6 +7,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Instructions</title>
     <link rel="stylesheet" href="style.css">
+
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
@@ -14,15 +16,21 @@
 </head>
 
 <body>
+
+    <!-- navbar used to navigate between pages -->
     <nav class="navbar">
         <div class="nav-title">Instructions</div>
+
         <ul class="nav-links">
             <li><a href="../GameTab/index.html">Game</a></li>
             <li><a class="active" href="index.html">Instructions</a></li>
-            <li><a href="../ExtraResourcesTab/index.html">Extra Resources</a></li>
+            <li><a href="../ExtraResourceTab/index.html">Extra Resources</a></li>
         </ul>
     </nav>
+
     <br>
+
+    <!-- contains all the instructions for the game -->
     <div class="text-box">
         <h2>How to Play Calculated Risk</h2>
 
@@ -32,7 +40,9 @@
             opponents, use statistical clues to make informed decisions, and win the most tricks!
         </p>
 
+        <!-- explains the cards and how they are distributed -->
         <h3>1. The Deck</h3>
+
         <ul>
             <li>The game uses 52 unique cards, numbered from 1 to 52.</li>
             <li>There are four players: you and three computer-controlled opponents.</li>
@@ -41,26 +51,36 @@
             <li>There are no suits or trump cards.</li>
         </ul>
 
+        <!-- explains what happens during each round -->
         <h3>2. Playing a Trick</h3>
+
         <ul>
-            <li>Each player selects one card from their hand to play.</li>
+            <li>Each bot randomly selects and plays a card from its hand.</li>
+            <li>Answer the probability question before selecting your card.</li>
             <li>All four players contribute one card to each trick.</li>
             <li>The player who plays the highest-numbered card wins the trick.</li>
-            <li>The winner earns one point and leads the next trick.</li>
+            <li>The winner earns one point.</li>
+            <li>Click the Next Round button to continue playing.</li>
             <li>A complete game consists of 13 tricks.</li>
         </ul>
 
+        <!-- explains how the probability questions work -->
         <h3>3. Probability Challenges</h3>
+
         <ul>
-            <li>Throughout the game, you will encounter probability-based questions.</li>
-            <li>Use the clues provided about your opponents' cards to answer each question.</li>
-            <li>Apply concepts such as conditional probability, independent and dependent events, and probability
-                distributions.</li>
+            <li>You must correctly answer a probability question before playing your card.</li>
+            <li>Use the known information provided to help calculate your answer.</li>
+            <li>Apply concepts such as conditional probability, sample spaces, and dependent events.</li>
             <li>Remember that cards in your hand and cards already played are no longer unknown.</li>
-            <li>Use your calculations to make more informed decisions during gameplay.</li>
+            <li>Divide the number of favorable outcomes by the total number of possible outcomes to calculate the probability.</li>
+            <li>Enter your answer as a percentage rounded to the nearest whole number without the percent sign.</li>
+            <li>If your answer is incorrect, you can try again.</li>
+            <li>During the final round, no probability question is required because no unknown cards remain.</li>
         </ul>
 
+        <!-- explains how the final winner is determined -->
         <h3>4. Winning the Game</h3>
+
         <ul>
             <li>Your objective is to win more tricks than any other player.</li>
             <li>Each trick won contributes one point to your final score.</li>
@@ -68,11 +88,14 @@
             <li>If multiple players share the highest score, the game ends in a tie.</li>
         </ul>
 
+        <!-- gives the player some tips to help them win -->
         <h3>5. Strategy Tips</h3>
+
         <ul>
             <li>Keep track of high-numbered cards that have already been played.</li>
             <li>Use probability clues to estimate which cards your opponents might hold.</li>
             <li>Avoid wasting your strongest cards when a weaker card could win the trick.</li>
+            <li>Save your stronger cards for future rounds if you cannot win the current trick.</li>
             <li>Think carefully before playing: every card can only be used once!</li>
         </ul>
 

@@ -1,37 +1,33 @@
 
+/* these are the colors used throughout the website */
 :root {
-    /* Backgrounds */
     --bg-primary: #111827;
     --bg-secondary: #1C2A3D;
     --bg-navbar: #263448;
     --bg-card: #293C53;
     --bg-input: #2A3C52;
 
-    /* Game Table */
     --table-green: #205244;
 
-    /* Accents */
     --accent-primary: #31766E;
     --accent-light: #8DD4C0;
 
-    /* Typography */
     --text-primary: #F7F5ED;
     --text-secondary: #D1DBE9;
     --text-muted: #9DB2C8;
 
-    /* Borders */
     --border-primary: #53667B;
 
-    /* Playing Cards */
     --playing-card: #F7F5ED;
     --playing-card-text: #243447;
 }
 
-/* Whole Page */
+/* makes sure padding doesnt change the size of elements */
 * {
     box-sizing: border-box;
 }
 
+/* general styling for the entire page */
 body {
     margin: 30px;
     font-family: "Manrope", sans-serif;
@@ -44,7 +40,7 @@ h1, h2, h3 {
     font-weight: 600;
 }
 
-/* Navigation */
+/* navbar at the top of the page */
 .navbar {
     display: flex;
     justify-content: space-between;
@@ -55,11 +51,11 @@ h1, h2, h3 {
 }
 
 .nav-title {
-    color: var(--text-primary);
     font-size: 1.5rem;
     font-weight: bold;
 }
 
+/* puts all the navigation links next to each other */
 .nav-links {
     display: flex;
     list-style: none;
@@ -73,31 +69,28 @@ h1, h2, h3 {
     text-decoration: none;
 }
 
-.nav-links a:hover,
+/* shows which page the user is currently on */
 .nav-links a.active {
     color: var(--accent-light);
 }
 
-/* Main Content */
 main {
     margin-top: 20px;
 }
 
-/* Game Status */
+/* shows the current status of the game and round */
 .game-status {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    gap: 20px;
-
     background-color: var(--bg-secondary);
-    padding: 1rem 2rem;
+    padding: 20px;
     border-radius: 12px;
     margin-bottom: 20px;
 }
 
 .game-status h2 {
-    margin: 0 0 8px 0;
+    margin: 0 0 8px;
 }
 
 .game-status p {
@@ -115,15 +108,14 @@ main {
     margin-bottom: 8px;
 }
 
-/* Dashboard Layout */
+/* splits the page into the game and probability sections */
 .dashboard {
     display: grid;
     grid-template-columns: minmax(0, 1.8fr) minmax(0, 1fr);
     gap: 20px;
-    align-items: stretch;
 }
 
-/* Game Area */
+/* left side of the page where the actual game is played */
 .game-area {
     background-color: var(--bg-secondary);
     padding: 20px;
@@ -131,14 +123,15 @@ main {
     min-width: 0;
 }
 
-/* Opponent Boxes */
+/* puts the three opponents next to each other */
 .opponents {
     display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-template-columns: repeat(3, 1fr);
     gap: 12px;
     margin-bottom: 20px;
 }
 
+/* each opponent has their own box with their information */
 .opponent {
     background-color: var(--bg-card);
     padding: 15px;
@@ -157,17 +150,15 @@ main {
     margin: 5px 0;
 }
 
-/* Playing Table */
+/* the green table where the played cards are shown */
 .game-table {
     background-color: var(--table-green);
     border-radius: 16px;
     min-height: 250px;
-
     display: flex;
     flex-direction: column;
     justify-content: center;
     align-items: center;
-
     padding: 20px;
     margin-bottom: 20px;
 }
@@ -177,40 +168,38 @@ main {
     margin-bottom: 25px;
 }
 
-/* Cards */
+/* makes the played cards appear next to each other */
 .played-cards {
     display: flex;
     justify-content: center;
     gap: 12px;
 }
 
+/* basic styling used for all the cards in the game */
 .card {
     width: 50px;
     height: 75px;
     flex-shrink: 0;
-
     background-color: var(--playing-card);
     color: var(--playing-card-text);
-
     display: flex;
     justify-content: center;
     align-items: center;
-
     border: none;
     border-radius: 8px;
-    font-family: "Manrope", sans-serif;
+    font-family: inherit;
     font-weight: bold;
     font-size: 1rem;
 }
 
-/* Empty Card Slot */
+/* used when a player hasnt placed a card yet */
 .empty-card {
     background-color: transparent;
     color: var(--text-primary);
     border: 2px dashed var(--accent-light);
 }
 
-/* Player's Hand */
+/* section at the bottom that contains the players hand */
 .player-area {
     background-color: var(--bg-card);
     border-radius: 12px;
@@ -221,7 +210,6 @@ main {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    gap: 12px;
     margin-bottom: 15px;
 }
 
@@ -234,35 +222,27 @@ main {
     color: var(--text-muted);
 }
 
-/* Player Cards */
+/* allows the player to scroll if all the cards dont fit */
 .player-cards {
     display: flex;
     gap: 8px;
     overflow-x: auto;
-    padding: 10px 0 18px;
+    padding: 10px 0;
 }
 
+/* shows the user that the cards can be clicked */
 .player-cards .card {
     cursor: pointer;
-    transition: transform 0.2s ease,
-                background-color 0.2s ease;
 }
 
-.player-cards .card:hover {
-    transform: translateY(-8px);
-    background-color: #DDECE4;
-}
-
-/* Probability Panel */
+/* right side of the page where the probability questions are */
 .probability-panel {
     background-color: var(--bg-secondary);
     border-radius: 12px;
     padding: 25px;
-
     display: flex;
     flex-direction: column;
     gap: 20px;
-
     min-width: 0;
 }
 
@@ -279,13 +259,11 @@ main {
 }
 
 .question {
-    color: var(--text-primary);
-    font-size: 1rem;
     line-height: 1.7;
     margin: 0;
 }
 
-/* Known Information */
+/* gives the player information they can use to solve the question */
 .information-box {
     background-color: var(--bg-card);
     padding: 20px;
@@ -294,7 +272,6 @@ main {
 
 .information-box h3 {
     color: var(--accent-light);
-    font-size: 0.95rem;
     margin-top: 0;
 }
 
@@ -309,7 +286,7 @@ main {
     font-size: 0.9rem;
 }
 
-/* Answer Input */
+/* this is where the player enters their answer */
 .answer-area {
     display: flex;
     flex-direction: column;
@@ -325,47 +302,40 @@ main {
     background-color: var(--bg-input);
     border: 1px solid var(--border-primary);
     border-radius: 8px;
-
     padding: 14px;
     color: var(--text-primary);
-    font-family: "Manrope", sans-serif;
+    font-family: inherit;
     font-size: 0.95rem;
     width: 100%;
 }
 
+/* makes it easier to see when the input is selected */
 .answer-area input:focus {
     outline: 2px solid var(--accent-light);
 }
 
-/* Submit Button */
+/* button used to submit the answer to the question */
 .submit-button {
     background-color: var(--accent-primary);
     color: white;
-
     border: none;
     border-radius: 8px;
     padding: 14px 20px;
-
-    font-family: "Manrope", sans-serif;
+    font-family: inherit;
     font-weight: bold;
     font-size: 0.95rem;
-
     cursor: pointer;
     margin-top: auto;
-    transition: background-color 0.2s ease;
 }
 
-.submit-button:hover {
-    background-color: #40968A;
-}
-
-/* Responsive Layout */
+/* puts the probability section below the game on smaller screens */
 @media (max-width: 900px) {
     .dashboard {
         grid-template-columns: 1fr;
     }
 }
 
+/* adjusts some of the sizes so the website works on phones */
 @media (max-width: 600px) {
     body {
         margin: 12px;
@@ -379,12 +349,12 @@ main {
     .nav-links {
         flex-wrap: wrap;
         justify-content: center;
-        gap: 12px;
     }
 
     .game-status {
         flex-direction: column;
         align-items: flex-start;
+        gap: 10px;
     }
 
     .round-info {

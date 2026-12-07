@@ -5,6 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Calculated Risk - Game</title>
+
     <link rel="stylesheet" href="style.css">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -13,7 +14,8 @@
 </head>
 
 <body>
-    <!-- Navigation Bar -->
+
+    <!-- navbar at the top of the website -->
     <nav class="navbar">
         <div class="nav-title">Calculated Risk</div>
 
@@ -25,7 +27,8 @@
     </nav>
 
     <main>
-        <!-- Game Status -->
+
+        <!-- shows the current round and the players score -->
         <section class="game-status">
             <div>
                 <h2>Game Dashboard</h2>
@@ -38,13 +41,13 @@
             </div>
         </section>
 
-        <!-- Main Dashboard -->
+        <!-- contains both the game and the probability section -->
         <div class="dashboard">
 
-            <!-- Left Column -->
+            <!-- left side where the actual game is played -->
             <section class="game-area">
 
-                <!-- Computer Players -->
+                <!-- shows how many cards and points each bot has -->
                 <div class="opponents">
                     <div class="opponent">
                         <h3>Bot 1</h3>
@@ -65,66 +68,52 @@
                     </div>
                 </div>
 
-                <!-- Playing Table -->
+                <!-- this is where the cards played by everyone show up -->
                 <div class="game-table">
                     <h3>Current Trick</h3>
 
                     <div class="played-cards">
-                        <div class="card">12</div>
-                        <div class="card">27</div>
-                        <div class="card">41</div>
+                        <div class="card">?</div>
+                        <div class="card">?</div>
+                        <div class="card">?</div>
                         <div class="card empty-card">?</div>
                     </div>
                 </div>
 
-                <!-- Player's Cards -->
+                <!-- contains all the cards that the player currently has -->
                 <div class="player-area">
                     <div class="player-heading">
                         <h3>Your Hand</h3>
                         <p>13 Cards</p>
                     </div>
 
-                    <div class="player-cards">
-                        <button class="card">2</button>
-                        <button class="card">6</button>
-                        <button class="card">9</button>
-                        <button class="card">13</button>
-                        <button class="card">17</button>
-                        <button class="card">20</button>
-                        <button class="card">25</button>
-                        <button class="card">29</button>
-                        <button class="card">33</button>
-                        <button class="card">36</button>
-                        <button class="card">40</button>
-                        <button class="card">45</button>
-                        <button class="card">52</button>
-                    </div>
+                    <!-- the javascript generates the cards here -->
+                    <div class="player-cards"></div>
+
+                    <!-- only shows up after everyone has played a card -->
+                    <button class="submit-button" id="next-round" hidden>
+                        Next Round
+                    </button>
                 </div>
             </section>
 
-            <!-- Right Column: Probability Lab -->
+            <!-- right side where the player answers probability questions -->
             <aside class="probability-panel">
                 <h2>Probability Lab</h2>
 
                 <p class="question-label">Question 1</p>
 
-                <p class="question">
-                    What is the probability that Bot 2
-                    holds card 35?
-                </p>
+                <!-- the question changes depending on the cards left -->
+                <p class="question"></p>
 
-                <!-- Information Box -->
+                <!-- gives the player information to help solve the question -->
                 <div class="information-box">
                     <h3>Known Information</h3>
 
-                    <ul>
-                        <li>Cards in your hand: 13</li>
-                        <li>Cards already played: 3</li>
-                        <li>Cards in Bot 2's hand: 12</li>
-                    </ul>
+                    <ul></ul>
                 </div>
 
-                <!-- Answer Area -->
+                <!-- where the player types in their answer -->
                 <div class="answer-area">
                     <label for="probability-answer">
                         Your Answer
@@ -133,15 +122,23 @@
                     <input
                         type="text"
                         id="probability-answer"
-                        placeholder="Enter probability..."
+                        placeholder="Enter a whole number percentage"
                     >
                 </div>
 
+                <!-- checks whether the answer is correct -->
                 <button class="submit-button">
                     Submit Answer
                 </button>
+
+                <!-- tells the player if they got it right and who won the round -->
+                <p id="answer-feedback"></p>
             </aside>
         </div>
     </main>
+
+    <!-- connects the javascript to the html -->
+    <script src="script.js"></script>
+
 </body>
 </html>
