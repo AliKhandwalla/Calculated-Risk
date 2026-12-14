@@ -122,3 +122,13 @@ h1, h2, h3 {
     grid-template-columns: 1fr;
   }
 }
+
+/* Probability formula images */
+.formula-image {
+    display: block;
+    width: 350px;
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+    margin: 15px 0;
+}
