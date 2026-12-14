@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -9,7 +10,9 @@
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&family=Quicksand:wght@300..700&display=swap" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&family=Quicksand:wght@300..700&display=swap"
+        rel="stylesheet">
 </head>
 
 <body>
@@ -119,11 +122,9 @@
                         Your Answer
                     </label>
 
-                    <input
-                        type="text"
-                        id="probability-answer"
-                        placeholder="Enter a whole number percentage"
-                    >
+                    <!-- Only accepts whole number percentages from 0 to 100 -->
+                    <input type="number" id="probability-answer" min="0" max="100" step="1" required
+                        placeholder="Enter a whole number percentage">
                 </div>
 
                 <!-- checks whether the answer is correct -->

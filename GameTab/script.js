@@ -133,12 +133,19 @@ submitButton.onclick = function() {
 
     let answer = Number(answerInput.value);
 
+    // checks if the answer is a valid percentage
+    if (!Number.isInteger(answer) || answer < 0 || answer > 100) {
+        feedback.textContent = "Enter a whole number between 0 and 100";
+        return;
+    }
+
+    // checks if the answer is correct
     if (answer === correctAnswer) {
         feedback.textContent = "Correct! You can now play a card";
         answered = true;
         submitButton.disabled = true;
     } else {
-        feedback.textContent = "Incorrect answer try again";
+        feedback.textContent = "Incorrect answer, try again";
     }
 };
 
