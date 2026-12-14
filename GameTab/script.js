@@ -1,4 +1,3 @@
-
 // these are the variables that keep track of the game
 let deck = [];
 let hands = [[], [], [], []];

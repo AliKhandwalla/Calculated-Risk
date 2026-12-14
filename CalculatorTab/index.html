@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Probability Calculator</title>
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&family=Quicksand:wght@300..700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Navigation bar -->
+    <nav class="navbar">
+        <div class="nav-title">Probability Calculator</div>
+
+        <ul class="nav-links">
+            <li><a href="../GameTab/index.html">Game</a></li>
+            <li><a href="../InstructionsTab/index.html">Instructions</a></li>
+            <li><a class="active" href="index.html">Calculator</a></li>
+            <li><a href="../ExtraResourceTab/index.html">Extra Resources</a></li>
+        </ul>
+    </nav>
+
+    <!-- Explains the probability formula -->
+    <div class="text-box">
+        <h2>Probability Calculator</h2>
+        <p>Use this calculator to solve for probability, favorable outcomes, or total outcomes.</p>
+        <p>Probability = Favorable Outcomes / Total Outcomes</p>
+        <p>Enter any two values and leave the value you want to calculate blank.</p>
+    </div>
+
+    <!-- Calculator inputs -->
+    <div class="box">
+        <label for="probability">Probability (%)</label>
+        <input type="number" id="probability" min="0" max="100" step="any" placeholder="Probability">
+
+        <label for="favorable">Favorable Outcomes</label>
+        <input type="number" id="favorable" min="0" step="1" placeholder="Favorable outcomes">
+
+        <label for="total">Total Outcomes</label>
+        <input type="number" id="total" min="1" step="1" placeholder="Total outcomes">
+
+        <button id="calculate">Calculate</button>
+        <button id="reset">Reset</button>
+
+        <!-- Displays the result or an error message -->
+        <p id="result"></p>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

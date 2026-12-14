@@ -40,7 +40,7 @@ h1, h2, h3 {
     font-weight: 600;
 }
 
-/* navbar at the top of the page */
+/* navbar */
 .navbar {
     display: flex;
     justify-content: space-between;
@@ -51,11 +51,11 @@ h1, h2, h3 {
 }
 
 .nav-title {
+    color: var(--text-primary);
     font-size: 1.5rem;
     font-weight: bold;
 }
 
-/* puts all the navigation links next to each other */
 .nav-links {
     display: flex;
     list-style: none;
@@ -69,8 +69,7 @@ h1, h2, h3 {
     text-decoration: none;
 }
 
-/* shows which page the user is currently on */
-.nav-links a.active {
+.nav-links a:hover {
     color: var(--accent-light);
 }
 
